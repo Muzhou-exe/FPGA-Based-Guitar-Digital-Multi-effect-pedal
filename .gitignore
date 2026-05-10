@@ -1,0 +1,41 @@
+# Vivado generated artifacts
+*.cache/
+*.runs/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.srcs/sources_1/ip/*/
+*.srcs/sources_1/imports/
+*.xpr
+*.jou
+*.log
+*.str
+*.pb
+*.dcp
+*.wdb
+*.bak
+.Xil/
+vivado_*.backup/
+vivado_pid*.str
+hd_visual/
+
+# Generated workspace from create_project.tcl
+vivado_project/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

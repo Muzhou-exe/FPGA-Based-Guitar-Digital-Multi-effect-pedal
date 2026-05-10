@@ -1,0 +1,194 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date             : Fri Apr 10 16:22:29 2026
+| Host             : Muzhou-exe running 64-bit major release  (build 9200)
+| Command          : report_power -file top_power_routed.rpt -pb top_power_summary_routed.pb -rpx top_power_routed.rpx
+| Design           : top
+| Device           : xc7a35tcpg236-1
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+-------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+--------------+
+| Total On-Chip Power (W)  | 0.238        |
+| Design Power Budget (W)  | Unspecified* |
+| Power Budget Margin (W)  | NA           |
+| Dynamic (W)              | 0.164        |
+| Device Static (W)        | 0.074        |
+| Effective TJA (C/W)      | 5.0          |
+| Max Ambient (C)          | 83.8         |
+| Junction Temperature (C) | 26.2         |
+| Confidence Level         | Low          |
+| Setting File             | ---          |
+| Simulation Activity File | ---          |
+| Design Nets Matched      | NA           |
++--------------------------+--------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++----------------+-----------+----------+-----------+-----------------+
+| On-Chip        | Power (W) | Used     | Available | Utilization (%) |
++----------------+-----------+----------+-----------+-----------------+
+| Clocks         |     0.004 |        6 |       --- |             --- |
+| Slice Logic    |     0.011 |    17736 |       --- |             --- |
+|   LUT as Logic |     0.011 |     7286 |     20800 |           35.03 |
+|   CARRY4       |    <0.001 |      538 |      8150 |            6.60 |
+|   F7/F8 Muxes  |    <0.001 |     1437 |     32600 |            4.41 |
+|   Register     |    <0.001 |     7485 |     41600 |           17.99 |
+|   BUFG         |    <0.001 |        2 |        32 |            6.25 |
+|   Others       |     0.000 |       70 |       --- |             --- |
+| Signals        |     0.011 |    14355 |       --- |             --- |
+| Block RAM      |     0.005 |       33 |        50 |           66.00 |
+| MMCM           |     0.118 |        1 |         5 |           20.00 |
+| DSPs           |     0.002 |       20 |        90 |           22.22 |
+| I/O            |     0.013 |       56 |       106 |           52.83 |
+| Static Power   |     0.074 |          |           |                 |
+| Total          |     0.238 |          |           |                 |
++----------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
++-----------+-------------+-----------+-------------+------------+
+| Vccint    |       1.000 |     0.044 |       0.033 |      0.011 |
+| Vccaux    |       1.800 |     0.079 |       0.066 |      0.013 |
+| Vcco33    |       3.300 |     0.005 |       0.004 |      0.001 |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
+| Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |
+| Vccbram   |       1.000 |     0.001 |       0.000 |      0.001 |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |
++-----------+-------------+-----------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| User Input Data             | Confidence | Details                                                | Action                                                                                                     |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+| Design implementation state | High       | Design is routed                                       |                                                                                                            |
+| Clock nodes activity        | High       | User specified more than 95% of clocks                 |                                                                                                            |
+| I/O nodes activity          | Low        | More than 75% of inputs are missing user specification | Provide missing input activity with simulation results or by editing the "By Resource Type -> I/Os" view   |
+| Internal nodes activity     | Medium     | User specified less than 25% of internal nodes         | Provide missing internal nodes activity with simulation results or by editing the "By Resource Type" views |
+| Device models               | High       | Device models are Production                           |                                                                                                            |
+|                             |            |                                                        |                                                                                                            |
+| Overall confidence level    | Low        |                                                        |                                                                                                            |
++-----------------------------+------------+--------------------------------------------------------+------------------------------------------------------------------------------------------------------------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+--------------------------+
+| Ambient Temp (C)      | 25.0                     |
+| ThetaJA (C/W)         | 5.0                      |
+| Airflow (LFM)         | 250                      |
+| Heat Sink             | medium (Medium Profile)  |
+| ThetaSA (C/W)         | 4.6                      |
+| Board Selection       | medium (10"x10")         |
+| # of Board Layers     | 12to15 (12 to 15 Layers) |
+| Board Temperature (C) | 25.0                     |
++-----------------------+--------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++--------------------+-----------------------------------+-----------------+
+| Clock              | Domain                            | Constraint (ns) |
++--------------------+-----------------------------------+-----------------+
+| clk_out1_clk_wiz_0 | u_clk_wiz/inst/clk_out1_clk_wiz_0 |            81.4 |
+| clkfbout_clk_wiz_0 | u_clk_wiz/inst/clkfbout_clk_wiz_0 |            50.0 |
+| sys_clk_pin        | CLK100MHZ                         |            10.0 |
+| sys_clk_pin        | CLK100MHZ_IBUF_BUFG               |            10.0 |
++--------------------+-----------------------------------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++------------------------------------------------+-----------+
+| Name                                           | Power (W) |
++------------------------------------------------+-----------+
+| top                                            |     0.164 |
+|   s_byp                                        |    <0.001 |
+|   s_dlt                                        |    <0.001 |
+|   s_dly                                        |    <0.001 |
+|   s_ir                                         |    <0.001 |
+|   s_pm                                         |    <0.001 |
+|   s_rvb                                        |    <0.001 |
+|   s_vol                                        |    <0.001 |
+|   u_btn                                        |     0.002 |
+|     dC                                         |    <0.001 |
+|     dD                                         |    <0.001 |
+|     dL                                         |    <0.001 |
+|     dR                                         |    <0.001 |
+|     dU                                         |    <0.001 |
+|     pC                                         |    <0.001 |
+|     pD                                         |    <0.001 |
+|     pL                                         |    <0.001 |
+|     pR                                         |    <0.001 |
+|     pU                                         |    <0.001 |
+|   u_clk_wiz                                    |     0.118 |
+|     inst                                       |     0.118 |
+|   u_delay                                      |     0.002 |
+|   u_i2s_clk                                    |    <0.001 |
+|   u_ir                                         |     0.004 |
+|     u_coeff_rom                                |    <0.001 |
+|       U0                                       |    <0.001 |
+|         inst_blk_mem_gen                       |    <0.001 |
+|           gnbram.gnativebmg.native_blk_mem_gen |    <0.001 |
+|             valid.cstr                         |    <0.001 |
+|               ramloop[0].ram.r                 |    <0.001 |
+|                 prim_init.ram                  |    <0.001 |
+|   u_lpf                                        |    <0.001 |
+|   u_oled_ui                                    |     0.004 |
+|     u_oled                                     |     0.003 |
+|   u_preamp                                     |     0.011 |
+|   u_reverb                                     |     0.006 |
+|   u_rx                                         |    <0.001 |
+|   u_tuner                                      |    <0.001 |
+|   u_tx                                         |    <0.001 |
+|   u_vga                                        |     0.002 |
+|     u_vt                                       |    <0.001 |
++------------------------------------------------+-----------+
+
+
