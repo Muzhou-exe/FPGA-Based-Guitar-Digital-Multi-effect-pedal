@@ -1,5 +1,9 @@
 # FPGA-Based Guitar Digital Multi-effect Pedal
 
+<p align="center">
+  <img src="docs/images/hero.jpg" alt="Basys3 running the pedal with VGA signal-chain display, OLED parameter page, and guitar in frame" width="780">
+</p>
+
 A real-time, multi-effect electric-guitar pedal implemented entirely in
 hardware on a Digilent Basys3 (Xilinx Artix-7) FPGA. The full effects chain
 runs at a 48 kHz, 24-bit sample rate over an I2S codec with a worst-case
